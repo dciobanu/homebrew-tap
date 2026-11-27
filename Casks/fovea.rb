@@ -1,6 +1,6 @@
 cask "fovea" do
-  version "0.2.18"
-  sha256 "6d91bca8550d4cfa7a15d6ffc2b757f80166750fafa7a638c47e11ff06a60de4"
+  version "0.2.19"
+  sha256 "bc4c51bb5a021bf0cb85f1535b863a0deb5ec7e265b8515960867e27a2fa801e"
 
   url "https://github.com/IDv4/fovea-releases/releases/download/v#{version}/Fovea-#{version}.zip"
   name "Fovea"
